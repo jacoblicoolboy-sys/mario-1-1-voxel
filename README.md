@@ -45,7 +45,7 @@ certutil -hashfile 马里奥1-1体素版-Win64.zip SHA256
 
 - Windows 10 / 11 64 位
 - 显卡支持 WebGPU（D3D12）或 Vulkan，建议独立显卡
-- 无需要安装 Node.js、无需联网，解压即用
+- 免安装：不需要装 Node.js，不用联网，解压即用
 
 若画面异常 / 卡顿，先尝试更新显卡驱动；仍不行时检查浏览器内核是否启用了 GPU 加速（本构建基于 Chromium）。
 
