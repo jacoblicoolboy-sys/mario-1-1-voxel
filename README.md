@@ -11,15 +11,15 @@
 
 ## 一、下载
 
-二进制包 **不放在仓库里**（123MB 超过 GitHub 单文件 100MB 限制），请在 Releases 页面下载：
+二进制包 **不放在仓库里**（123MB 超过 GitHub 单文件 100MB 限制），到 Releases 页下载：
 
-下载页：https://github.com/jacoblicoolboy-sys/mario-1-1-voxel/releases/latest
+https://github.com/jacoblicoolboy-sys/mario-1-1-voxel/releases/latest
 
-| 文件 | 大小 | 解压后 |
+| 发布页上的文件名 | 大小 | 解压后 |
 | --- | --- | --- |
-| Win64 压缩包（`*.zip`） | 123.1 MB | 约 308.8 MB |
+| `1-1.-Win64.zip` | 123.1 MB | 约 308.8 MB |
 
-> 文件名说明：你手里的文件叫 `马里奥1-1体素版-Win64.zip`，但 GitHub 在上传 Release 附件时，会把文件名里的非 ASCII 字符（中文等）自动替换成点号，所以页面上可能显示成 `1-1.-Win64.zip` 这类样子。这是 GitHub 服务端的附件命名规则，和文件内容无关，SHA256 不变。
+> 关于文件名：原始文件叫 `马里奥1-1体素版-Win64.zip`；GitHub 上传 Release 附件时会把文件名里的中文等非 ASCII 字符替换成点号，所以页面上显示为 `1-1.-Win64.zip`。文件内容没变，SHA256 与本地一致。
 
 SHA256（下载后可校对）：
 
@@ -27,10 +27,10 @@ SHA256（下载后可校对）：
 AFDC61A1BAAD285610587571A9A448EEEBAAF05F9294AD291C9D2FCCA607DC8D
 ```
 
-校验命令（把文件名换成你下载后的实际名字）：
+校验命令（在下载目录下执行）：
 
 ```
-certutil -hashfile 下载的包.zip SHA256
+certutil -hashfile 1-1.-Win64.zip SHA256
 ```
 
 ---
