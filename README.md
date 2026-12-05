@@ -11,11 +11,15 @@
 
 ## 一、下载
 
-二进制包 **不放在仓库里**（123MB 超过 GitHub 单文件 100MB 限制），请到右侧 **Releases** 下载：
+二进制包 **不放在仓库里**（123MB 超过 GitHub 单文件 100MB 限制），请在 Releases 页面下载：
+
+下载页：https://github.com/jacoblicoolboy-sys/mario-1-1-voxel/releases/latest
 
 | 文件 | 大小 | 解压后 |
 | --- | --- | --- |
-| `马里奥1-1体素版-Win64.zip` | 123.1 MB | 约 308.8 MB |
+| Win64 压缩包（`*.zip`） | 123.1 MB | 约 308.8 MB |
+
+> 文件名说明：原文件名是 `马里奥1-1体素版-Win64.zip`，但 GitHub 上传 Release 附件时会把非 ASCII 字符（中文等）自动替成点号，所以页面上可能显示成 `1-1.-Win64.zip` 之类的样子。这是 GitHub 的附件命名规则，不影响文件内容。
 
 SHA256（下载后可校对）：
 
@@ -23,10 +27,10 @@ SHA256（下载后可校对）：
 AFDC61A1BAAD285610587571A9A448EEEBAAF05F9294AD291C9D2FCCA607DC8D
 ```
 
-校验命令（把文件名换成你本地的）：
+校验命令（把文件名换成你下载后的实际名字）：
 
 ```
-certutil -hashfile 马里奥1-1体素版-Win64.zip SHA256
+certutil -hashfile 下载的包.zip SHA256
 ```
 
 ---
